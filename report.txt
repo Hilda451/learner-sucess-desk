@@ -1,22 +1,7 @@
-with open(
-    "report.txt",
-    "w"
-) as report:
-
-    report.write(
-        "LEARNER SUCCESS REPORT\n"
-    )
-
-    report.write(
-        f"Valid: {len(accepted)}\n"
-    )
-
-    report.write(
-        f"Rejected: {len(rejected)}\n"
-    )
-
-with open("report.txt", "a") as report:
-
-    report.write(
-        "\nFinal report completed."
-    )
+3 valid 
+1 rejected 
+follow up dates
+L101 register on 2026/10/01 so the follow up is on the 15/10/2026
+L102 registered on 2026/10/03 then follow up is on the 17/10/2026
+L103 registered on 2026/10/05 then follow up is on the 19/10/2026
+L104 rejected due to invalid quiz marks    
